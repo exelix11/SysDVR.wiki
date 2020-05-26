@@ -6,7 +6,13 @@ There are two advantages with this approach, first you can choose to stream only
 
 To use this mode select `Stream over TCP Bridge` in SysDVR Config.
 
-Now, if you're using SysDVR-ClientGUI, just select `TCP Bridge (network mode)`, type your switch IP address select the mpv path and click launch. In a few seconds the stream should start.
+### SysDVR-ClientGUI (Windows only)
+Select `TCP Bridge (network mode)`, type your switch IP address select the mpv path and click launch. In a few seconds the stream should start.
 
-For SysDVR-Client you'll have to launch it like: `SysDVR-Client bridge <switch ip address>`, replace `<switch ip address>` with your console IP address, no port is needed.\
-Once it's running you can launch mpv from another terminal like this: `mpv rtsp://127.0.0.1:6666/` (this time `127.0.0.1` is the fixed local IP of your PC and you don't need to change it)
+You can find your console IP address in the settings.
+
+### SysDVR-Client
+Launch it like: `SysDVR-Client bridge <switch ip address>`, replace `<switch ip address>` with your console IP address, no port is needed.
+
+Once it's running you can launch mpv from another terminal using `mpv rtsp://127.0.0.1:6666/` \
+`127.0.0.1` is your computer static IP and you don't need to change it.
