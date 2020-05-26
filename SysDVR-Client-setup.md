@@ -1,6 +1,8 @@
 SysDVR-Client is a PC application that acts as a bridge between SysDVR and your video player, it's needed to improve performances by using some custom-built streaming protocols.
 
-Note that SysDVR-Client is not needed if you're only streaming with the [Network RTSP mode]()
+Note that SysDVR-Client is not needed if you're only streaming with the [Network RTSP mode](https://github.com/exelix11/SysDVR/wiki/Network-RTSP-mode-(default-mode))
+
+If you encounter any issue check the [troubleshooting page](https://github.com/exelix11/SysDVR/wiki/Troubleshooting)
 
 # Setting up SysDVR-Client
 Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), download and extract the `SysDVR-Client.7z` file, among the various files it contains two executables:
@@ -16,7 +18,8 @@ On Windows you can also use SysDVR-ClientGUI, it will automatically configure st
 You can see all the streaming options by launching `SysDVR-Client --help`
 
 # USB Driver setup
-To stream via USB you must install the custom SysDVR driver, **this step is only needed if you want to stream via USB, it's not needed for network modes.**
+To [stream via USB](https://github.com/exelix11/SysDVR/wiki/USB-streaming) you must install the custom SysDVR driver.\
+**This step is only needed if you want to stream via USB, it's not needed for network modes.**
 
 The driver won't interfere with other USB homebrews as it uses a custom device ID. 
 
