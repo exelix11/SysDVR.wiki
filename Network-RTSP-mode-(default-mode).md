@@ -1,5 +1,7 @@
 This is the simplest to setup but requires a very strong connection between the PC and your console, select `Stream over RTSP` in SysDVR Config and you're ready to go.
 
-To begin streaming open a terminal/command prompt in the mpv directory and run `mpv rtsp://<SwitchIpAddress>:6666/`, replace `<SwitchIpAddress>` with the IP address of your console (you can find it in the connection settings).
+For this you need just your console and a video player, SysDVR-Client is not needed.
+
+To begin streaming open a terminal/command prompt in the mpv directory and run `mpv rtsp://<SwitchIpAddress>:6666/`, replace `<SwitchIpAddress>` with the IP address of your console, you can find it in the settings.
 
 *Note for windows 10 users:* In the past i recommended to use windows 10 hotspot mode in case you don't have a LAN adapter, turns out that windows firewall may block the data from the switch when using certain players, as a workaround you can try a different player or **temporarily** disable windows firewall while streaming. 
