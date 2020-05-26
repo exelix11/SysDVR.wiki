@@ -8,4 +8,5 @@ Select `USB (requires setting up USB drivers)`, select the mpv path and click la
 ### SysDVR-Client
 Launch `SysDVR-Client usb` to begin streaming, you can add the `--no-video` or `--no-audio` options to disable one of the streams. 
 
-After that you just need to launch mpv like this: `mpv rtsp://127.0.0.1:6666/`. `127.0.0.1` is your computer static IP and you don't need to change it.
+After that you just need to launch mpv like this: `mpv rtsp://127.0.0.1:6666/`.\
+`127.0.0.1` is your computer static IP and you don't need to change it.
