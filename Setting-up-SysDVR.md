@@ -1,3 +1,5 @@
+This page is to install SysDVR, it is the sysmodule, aka the homebrew that stays in background on your console and streams gameplay.
+
 Before continuing make sure you're using latest version of atmosphere (other CFWs should work but I won't provide support for them)
 
 Then go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), you'll find the following releases:
