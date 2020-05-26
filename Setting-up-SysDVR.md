@@ -8,7 +8,7 @@ Then go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), you'
 
 You should use the full version unless you have specific requirements.
 
-Download one of the builds and extract it in the root of your sd card, the zips already contain the correct file structure.\
-If you added the module with the console on, you will need to restart your console for the module to be loaded.
+Download one of the builds and extract it in the root of your sd card, the zips already contain the correct file structure for atmosphere.\
+If you copied the files with the console on, you will need to restart your console for the module to be loaded.
 
 **By default SysDVR will stream over RTSP (network)**, to switch between modes and set the default one you can use the SysDVR Settings homebrew included in the zip.
