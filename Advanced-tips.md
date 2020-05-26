@@ -10,3 +10,5 @@ The best streaming setups i can think of, from best to worse, are:
 2) Switch and PC connected via lan to the same router.
 3) Switch connected to a near 5GHz router and PC connected via lan.
 
+## Libusb on windows
+Since SysDVR 4.0 the client has a custom WinUsb backend to improve USB performances on windows, due to protocol differences it won't work with libusb, if you're on windows and installed the `libusb-win32` driver you can force it by selecting `Force LibUsb backend` in the GUI or by adding `--no-winusb` to the command line.
