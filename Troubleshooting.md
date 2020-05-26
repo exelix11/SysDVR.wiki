@@ -19,6 +19,10 @@ Try installing the [Microsoft VC++ libs](https://support.microsoft.com/en-us/hel
 **Streaming doesn't work, the GUI launches a single black window, if I double click SysDVR-Client.exe nothing happens**\
 You didn't install the correct version of .NET core, try installing [this version](https://dotnet.microsoft.com/download/dotnet-core/thank-you/runtime-desktop-3.1.3-windows-x64-installer), if it still doesn't work check out [.NET core requirements](https://docs.microsoft.com/en-us/dotnet/core/install/dependencies?pivots=os-windows&tabs=netcore31) on microsoft's website. You may need to install [VC++ 2015 libs](https://www.microsoft.com/download/details.aspx?id=52685). If that still doesn't solve your issue you can try launching the client manually using `dotnet SysDVR-Client.dll` from the command propmt
 
+**Everything is setup correctly but nothing is being streamed**\
+First thing you need to do is to check whether the problem is on the SysDVR side or something on your pc. Try streaming again but enable `Log transfer info` in the GUI or append `--print-stats` to the command line.\
+This will print all the data being transferred from the switch. If nothing is being printed your problem is the game or the communication channel (Usb driver, firewall), if logs appears on screen the data is being received correctly and your problem is related to mpv or your video player. 
+
 **Everything is setup correctly but no video is showing**\
 Before starting to display the video mpv needs to aqcuire a keyframe, this usually happens automatically every ~2 seconds but for games where the screen is mostly static like 2D platformers this may take some time. A simple fix is to move the game camera around so the console emits a keyframe.
 
