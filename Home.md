@@ -1,5 +1,7 @@
 Welcome to the SysDVR wiki, here you can find the new SysDVR guide.
 
+Note that this guide is only for SysDVR verion 4.0, for previous versions refer to the [previous versions of the guide](https://github.com/exelix11/SysDVR/commits/master/readme.md) 
+
 Before starting here's a few info to keep in mind:
 - To use SysDVR your console must be hacked, as in be running a CFW
 - Users reported that SysDVR doesn't seem to cause bans, either way I recommend not connecting to the internet at all while running a CFW
