@@ -14,5 +14,7 @@ You can find your console IP address in the settings.
 ### SysDVR-Client
 Launch it like: `SysDVR-Client bridge <switch ip address>`, replace `<switch ip address>` with your console IP address, no port is needed.
 
+You can specify `--no-audio` and `--no-video` at the end to disable one of the streams.
+
 Once it's running you can launch mpv from another terminal using `mpv rtsp://127.0.0.1:6666/` \
 `127.0.0.1` is your computer static IP and you don't need to change it.
