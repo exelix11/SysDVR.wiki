@@ -33,6 +33,8 @@ Plug your switch in the computer and launch [zadig](https://zadig.akeo.ie/), ins
 
 If you installed the libusb driver previously and don't see `SysDVR (Nintendo Switch)` in the devices list click on Options and List all devices.
 
+Some users reported that zadig shows two devices called `SysDVR - Video (Interface 0)` and `SysDVR - Audio (Interface 1)` instead of a single device, not sure why it happens but it seems that you can just install the driver for both of them and it will work.
+
 This won't interfere with other applications that communicate with the switch via usb as this sysmodule uses a different product id.
 
 ## Driver setup on linux 
