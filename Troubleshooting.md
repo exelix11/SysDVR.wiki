@@ -1,6 +1,7 @@
 # Asking for help
 Before opening an issue or asking for help on [discord](https://discord.gg/rqU5Tf8) check if yours is one of the following common issues.\
-If this doesn't help make sure to provide the **full error message and informations about your setup** (such as windows version, switch firmware, CFW version and everything else that may be useful) when asking for support.
+If this doesn't help make sure to provide the **full error message and informations about your setup** (such as windows version, switch firmware, CFW version and everything else that may be useful) when asking for support.\
+In particular post the result of [Streaming doesn't work, where is the problem ?](https://github.com/exelix11/SysDVR/wiki/Troubleshooting#streaming-doesnt-work-where-is-the-problem-)
 
 # Console Issues
 ### After copying the sysmodule to the sd atmosphere won't boot anymore
