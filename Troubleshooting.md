@@ -36,7 +36,7 @@ You didn't install the correct version of .NET core, try installing [this versio
 ### Everything is setup correctly but no video is showing
 Before starting to display the video mpv needs to aqcuire a keyframe, this usually happens automatically every ~2 seconds but for games where the screen is mostly static like 2D platformers this may take some time. A simple fix is to move the game camera around so the console emits a keyframe.
 
-### hen using network stream there's a lot of delay or it increses over time
+### When using network stream there's a lot of delay or it increses over time
 Mpv will use a cache buffer to avoid lag when the connection drops some packets but this increases delay, you can disable it by using `--cache=no --cache-secs=0`, if this doesn't solve the issue likely your connection is not good enough for streaming.
 
 ### The video is laggy or there are a lot of glitches
