@@ -2,7 +2,7 @@ Low-Latency streaming works only when using [TCP Bridge](https://github.com/exel
 
 By default SysDVR-Client will stream over RTSP to have a synchronized audio and video feed. It's possible to disable synchronization and caches to have a low-latency stream.
 
-Due to software limitations it's not possible to stream the audio channel in real time, this means that low-latency streaming with just audio or video and audio will have some delay, while just video will be almost real time.
+Due to software limitations it's not possible to stream the audio channel in real time, this means that low-latency streaming with audio (aka just audio or both channels) will have some delay, while just video can be almost real time.
 
 ### SysDVR-ClientGUI (Windows only)
 First of all select the streaming source as you'd usually do according to your streaming mode ([USB](https://github.com/exelix11/SysDVR/wiki/USB-streaming) or [TCP Bridge](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode))
@@ -17,7 +17,7 @@ The `mpv untimed` option may create issues, if you notice something wrong try di
 To stream in single channel mode append `--mpv <path to mpv executable>` at the end of the streaming command.\
 This will automatically launch mpv by piping the data via stdin and as such only one stream is supported, by default it disables audio, specify `--no-video` to disable video instead.
 
-Low-latency RTSP mode is purely a matter of configuring mpv, launch SysDVR-Client normally and add the folowing command line options to mpv: `--profile=low-latency --no-cache --cache-secs=0 --demuxer-readahead-secs=0 --cache-pause=no`, adding `--untimed` will disable synchronization to play the video feed as fast as possible but could break audio, `--no-correct-pts` will use fixed timesteps and seems to break audio.
+Low-latency RTSP mode is purely a matter of configuring mpv, launch SysDVR-Client normally and add the following command line options to mpv: `--profile=low-latency --no-cache --cache-secs=0 --demuxer-readahead-secs=0 --cache-pause=no`, adding `--untimed` will disable synchronization to play the video feed as fast as possible but could break audio, `--no-correct-pts` will use fixed timesteps and seems to break audio.
 
 Mpv docs about this can be found [here](https://mpv.io/manual/stable/#low-latency-playback)
 
