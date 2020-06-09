@@ -21,9 +21,9 @@ This is because the USB interface is being used by SysDVR, if you're using the f
 ### Streaming doesn't work, where is the problem ?
 First thing you need to do is to check whether the problem is on the SysDVR side or something on your pc. \
 Try streaming either in **USB or TCP Bridge mode** but enable `Log transfer info` in the GUI or append `--print-stats` to the command line, what happens ?
-- A lot of text appears on screen means that SysDVR is correctly transmitting data.
+- A lot of text appears on screen: means that SysDVR is correctly transmitting data.
    - Your problem is related to mpv or your video player, scroll down to the issue about DLLs
-- No new text appears on screen means that SysDVR is not sending any data.
+- No new text appears or you get `timeout error`: means that SysDVR-client is not receiving any data.
    - Are you running a compatible game ? You can't stream if the game doesn't support video recording (long press of the capture button). You can't stream while you're in the home menu.
    - For USB streaming: Is the driver set up correctly ? scroll down to the `Streaming via USB doesn't work` issue
    - For network streaming: Your router or firewall may be blocking communication (common in wifi hotspots)
