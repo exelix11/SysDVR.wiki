@@ -10,7 +10,7 @@ Before starting here's a few info to keep in mind:
 - Stream quality depends heavily on the environment, you need a good usb wire or a stable connection
    - Stable connection means good WiFi signal strength on both pc and switch, NOT your internet speed
 
-In case of issues read the [troubleshooting page](https://github.com/exelix11/SysDVR/wiki/Troubleshooting) before opening an issue or asking on [discord](https://discord.gg/rqU5Tf8)
+**In case of issues read the [troubleshooting page](https://github.com/exelix11/SysDVR/wiki/Troubleshooting)**
 
 To get started check the index on the right or the bottom of the page if you're using a mobile device.
 
