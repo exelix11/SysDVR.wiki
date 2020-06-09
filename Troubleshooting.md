@@ -1,3 +1,7 @@
+# Asking for help
+Before opening an issue or asking for help on [discord](https://discord.gg/rqU5Tf8) check if yours is one of the following common issues.\
+If this doesn't help make sure to provide the **full error message and informations about your setup** (such as windows version, switch firmware, CFW version and everything else that may be useful) when asking for support.
+
 # Console Issues
 ### After copying the sysmodule to the sd atmosphere won't boot anymore
 This happens if you have too many sysmodules or ones particulary heavy like sysftpd, remove them to launch SysDVR.\
@@ -13,8 +17,9 @@ In case you copied SysDVR with the console on you have to reboot for it to launc
 This is because the USB interface is being used by SysDVR, if you're using the full version you can swith streaming modes using the SysDVR Settings homebrew included in the zip.
 
 # PC Issues
-### Everything is setup correctly but nothing is being streamed
-First thing you need to do is to check whether the problem is on the SysDVR side or something on your pc. Try streaming again but enable `Log transfer info` in the GUI or append `--print-stats` to the command line, what happens ?
+### Streaming doesn't work, where is the problem ?
+First thing you need to do is to check whether the problem is on the SysDVR side or something on your pc. \
+Try streaming either in **USB or TCP Bridge mode** but enable `Log transfer info` in the GUI or append `--print-stats` to the command line, what happens ?
 - A lot of text appears on screen means that SysDVR is correctly transmitting data.
    - Your problem is related to mpv or your video player, scroll down to the issue about DLLs
 - No new text appears on screen means that SysDVR is not sending any data.
