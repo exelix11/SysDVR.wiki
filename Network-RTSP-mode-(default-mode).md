@@ -1,6 +1,8 @@
-This is the simplest to setup but requires a very strong connection between the PC and your console, select `Stream over RTSP` in the SysDVR Settings homebrew and you're ready to go.
+This is the simplest to setup but requires a very strong connection between the PC and your console. For this you need just your console and a video player, SysDVR-Client is not needed.
 
-For this you need just your console and a video player, SysDVR-Client is not needed.
+Select `Stream over RTSP` in the SysDVR Settings homebrew and you're ready to go.
+
+Now **launch a compatible game**.
 
 To begin streaming open a terminal/command prompt in the mpv directory and run `mpv rtsp://<SwitchIpAddress>:6666/`, replace `<SwitchIpAddress>` with the IP address of your console, you can find it in the settings.
 
