@@ -6,6 +6,8 @@ There are two advantages with this approach, first you can choose to stream only
 
 To use this mode select `Stream over TCP Bridge` in SysDVR Config.
 
+Now **launch a compatible game** and connect with the client in one of the following ways.
+
 ### SysDVR-ClientGUI (Windows only)
 Select `TCP Bridge (network mode)`, type your switch IP address select the mpv path and click launch. In a few seconds the stream should start.
 
