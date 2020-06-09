@@ -5,8 +5,9 @@ If you really need other sysmodules at the same time you can try using the USB-O
 To remove SysDVR delete the `/atmosphere/contents/00FF0000A53BB665` folder, to remove other sysmodules if you're not sure about the right ID delete the whole `/atmosphere` folder and download a fresh copy of atmosphere.
 
 ### The SysDVR-settings app says that SysDVR isn't running but i've set it up correctly
-If you're using the full version SysDVR launches ~20 seconds after console boot, if you launch the settings up too quickly it won't connect, wait a bit and try again.
-SysDVR USB-Only version doesn't support the settings app.
+If you're using the full version SysDVR launches ~20 seconds after console boot, if you launch the settings up too quickly it won't connect, wait a bit and try again. \
+SysDVR USB-Only version doesn't support the settings app. \
+In case you copied SysDVR with the console on you have to reboot for it to launch.
 
 ### Homebrews using USB like GoldLeaf or nxmtp won't launch anymore
 This is because the USB interface is being used by SysDVR, if you're using the full version you can swith streaming modes using the SysDVR Settings homebrew included in the zip.
