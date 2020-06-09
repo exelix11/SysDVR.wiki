@@ -2,6 +2,8 @@ To use this mode you must [setup SysDVR-Client](https://github.com/exelix11/SysD
 
 To stream via USB select `Stream over USB` in SysDVR Config or download the USB-Only version.
 
+Now **launch a compatible game** and connect with the client in one of the following ways.
+
 ### SysDVR-ClientGUI (Windows only)
 Select `USB (requires setting up USB drivers)`, select the mpv path and click launch.
 
