@@ -5,7 +5,7 @@ The SysDVR server supports two modes: TCP and UDP, this usually doesn't matter b
 In mpv you can force udp mode by running `mpv rtsp://<SwitchIpAddress>:6666/ --rtsp-transport=udp`.
 
 ## Multiple client instances
-You can stream multiple consoles to the same pc by launching SysDVR-Client multiple times, for RTSP you have to change the port by adding the `--port <port number>` option to the command line. This is not supported in the GUI.
+You can stream multiple consoles to the same pc by launching SysDVR-Client multiple times, for RTSP you have to change the port by adding the `--rtsp-port <port number>` option to the command line. This is not supported in the GUI.
 
 ## Streaming setups
 The best streaming setups i can think of, from best to worse, are: 
