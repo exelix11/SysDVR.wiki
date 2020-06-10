@@ -25,17 +25,20 @@ The driver won't interfere with other USB homebrews as it uses a custom device I
 
 If you did this before version 4.0 you must do it again as the USB implementation changed to improve performances.
 
-If you have the full version of SysDVR before continuing launch the SysDVR Config homebrew on your switch and select `Stream over USB`.
+If you have the full version of SysDVR before continuing launch the SysDVR Settings homebrew on your switch and select `Stream over USB`.
 ## Driver setup on windows
-Plug your switch in the computer and launch [zadig](https://zadig.akeo.ie/), install the `WinUSB` driver for the `SysDVR (Nintendo Switch)` device.
+Plug your switch in the computer and launch [zadig](https://zadig.akeo.ie/).
+
+If you never installed a driver for SysDVR before you should see two devices called `SysDVR - Video (Interface 0)` and `SysDVR - Audio (Interface 1)`, install the `WinUSB` driver for both of them.
+
+If you installed the old LibUsb driver you may see only the `SysDVR (Nintendo Switch)` device, replace its driver by installing `WinUSB`.
+
+**If you see a device called just `Nintendo Switch` SysDVR is not running, double check your setup.** \
+If you don't see the SysDVR device in the devices list try selecting `List all devices` in the `Options` menu.
 
 **Before installing make sure the target device USB ID is `057e 3006`**, if it's different the sysmodule may not be running, try waiting a bit (it should start around 20 seconds after the console boot) or check again your setup.
 
-If you installed the libusb driver previously and don't see `SysDVR (Nintendo Switch)` in the devices list click on Options and List all devices.
-
-Some users reported that zadig shows two devices called `SysDVR - Video (Interface 0)` and `SysDVR - Audio (Interface 1)` instead of a single device, not sure why it happens but it seems that you can just install the driver for both of them and it will work.
-
-This won't interfere with other applications that communicate with the switch via usb as this sysmodule uses a different product id.
+After installing you may need to unplug and plug back in your console for the new driver to start working, in case of issues try rebooting your pc.
 
 ## Driver setup on linux 
 On linux you may have errors about loading the `libusb-1.0` library, this happens when the file name is different than the one expected by dotnet, you can make a symlink as described on the [LibUsbDotNet repo](https://github.com/LibUsbDotNet/LibUsbDotNet#linux-users):\
