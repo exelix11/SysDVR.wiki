@@ -6,4 +6,8 @@ Now **launch a compatible game**.
 
 To begin streaming open a terminal/command prompt in the mpv directory and run `mpv rtsp://<SwitchIpAddress>:6666/`, replace `<SwitchIpAddress>` with the IP address of your console, you can find it in the settings.
 
+**How do i open a command prompt in the mpv directory on windows ?**
+![](https://media.discordapp.net/attachments/643455945854156831/705706723771678761/s2.gif) \
+(this gif shows the SysDVR-client folder, you need to do it in the folder that contains mpv)
+
 *Note for windows 10 users:* In the past i recommended to use windows 10 hotspot mode in case you don't have a LAN adapter, turns out that windows firewall may block the data from the switch when using certain players, as a workaround you can try a different player or **temporarily** disable windows firewall while streaming. 
