@@ -3,6 +3,9 @@ Before opening an issue or asking for help on [discord](https://discord.gg/rqU5T
 If this doesn't help make sure to provide the **full error message and informations about your setup** (such as windows version, switch firmware, CFW version and everything else that may be useful) when asking for support.\
 In particular post the result of [Streaming doesn't work, where is the problem ?](https://github.com/exelix11/SysDVR/wiki/Troubleshooting#streaming-doesnt-work-where-is-the-problem-)
 
+# Version issues
+Make sure SysDVR on your console and SysDVR-Client on your pc are the same version. Eg if you use SysDVR 2.0 and SysDVR-Client 3.0 **it won't work**. When updating update both the sysmoudle on your console sd and the client on your pc, you may have to reboot your console.
+
 # Console Issues
 ### After copying the sysmodule to the sd atmosphere won't boot anymore
 This happens if you have too many sysmodules or ones particulary heavy like sysftpd, remove them to launch SysDVR.\
