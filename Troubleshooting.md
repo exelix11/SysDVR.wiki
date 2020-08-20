@@ -7,6 +7,10 @@ In particular post the result of [Streaming doesn't work, where is the problem ?
 Make sure SysDVR on your console and SysDVR-Client on your pc are the same version. Eg if you use SysDVR 2.0 and SysDVR-Client 3.0 **it won't work**. When updating update both the sysmoudle on your console sd and the client on your pc, you may have to reboot your console.
 
 # Console Issues
+### Is my game compatible ?
+Long press the capture button: If you can record a video then the game is compatible. \
+Some games allow capturing videos only in certain sections then you can stream with SysDVR only during those.
+
 ### After copying the sysmodule to the sd atmosphere won't boot anymore
 This happens if you have too many sysmodules or ones particulary heavy like sysftpd, remove them to launch SysDVR.\
 If you really need other sysmodules at the same time you can try using the USB-Only version as it uses less memory (300K vs 1.1MB)\
@@ -24,7 +28,7 @@ This is because the USB interface is being used by SysDVR, if you're using the f
 ### Streaming doesn't work, where is the problem ?
 First thing you need to do is to check whether the problem is on the SysDVR side or something on your pc. \
 Try streaming either in **USB or TCP Bridge mode** but enable `Log transfer info` in the GUI or append `--print-stats` to the command line, what happens ?
-- A lot of text appears on screen: means that SysDVR is correctly transmitting data.
+- A lot of scrolling text appears on screen: means that SysDVR is correctly transmitting data.
    - Your problem is related to mpv or your video player, scroll down to the issue about DLLs
 - No new text appears or you get `timeout error`: means that SysDVR-client is not receiving any data.
    - Are you running a compatible game ? You can't stream if the game doesn't support video recording (long press of the capture button). You can't stream while you're in the home menu.
