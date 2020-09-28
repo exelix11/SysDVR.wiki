@@ -40,7 +40,7 @@ Try again the [USB setup](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-
 On Windows make sure you installed the `WinUsb` driver, the previous versions of SysDVR required `libusb-win32` but it has been changed to improve performances, you'll have to setup the driver again.\
 If it still doesn't work try using the `Force LibUsb backend` option in the GUI or `--no-winusb` command line argument
 
-### SysDVR-Client or mpv doesn't work. They complain about missing DLLs or nothing happens
+### SysDVR-Client or mpv don't work. They complain about missing DLLs or nothing happens
 Try installing the [Microsoft VC++ libs](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads), depending on your Windows version you may need the x86 or x64 version (or both)
 
 ### Streaming doesn't work, the GUI launches a single black window, if I double click SysDVR-Client.exe nothing happens
