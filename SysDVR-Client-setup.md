@@ -11,7 +11,7 @@ Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), download 
 
 To run SysDVR-Client you need to install [.NET core 3.1](https://dotnet.microsoft.com/download), note that it's not the same as .NET framework that you may have already installed in the past.
 
-If you're on Windows you can launch SysDVR-Client just by typing its name in the command prompt, on linux and mac you'll have to type `dotnet UsbStream.dll` and append the arguments after that.
+If you're on Windows you can launch SysDVR-Client just by typing its name in the command prompt, on linux and mac you'll have to type `dotnet SysDVR-Client.dll` and append the arguments after that.
 
 On Windows you can also use SysDVR-ClientGUI, it will automatically configure streaming modes from a user-friendly UI and create shortcuts for them. 
 
