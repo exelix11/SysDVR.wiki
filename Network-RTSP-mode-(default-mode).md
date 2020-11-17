@@ -1,6 +1,6 @@
 This is the simplest to setup but requires a very strong connection between the PC and your console. For this you need just your console and a video player, SysDVR-Client is not needed.
 
-Select `Stream over RTSP` in the SysDVR Settings homebrew and you're ready to go.
+Select `Simple network mode` in the SysDVR Settings homebrew and you're ready to go.
 
 Now **launch a compatible game**.
 
