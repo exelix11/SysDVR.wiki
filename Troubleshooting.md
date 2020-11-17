@@ -10,13 +10,13 @@ Make sure SysDVR on your console and SysDVR-Client on your pc are the same versi
 First thing you need to do is to check whether the problem is on the SysDVR side or something on your pc. \
 Try streaming either in **USB or TCP Bridge mode** but enable `Show advanced options` and then `Log transfer info` in the GUI (add `--print-stats` if you're launching from the command line) to the command line, what happens ?
 - You get a connection error like `device refused the connection`, `device not found` or similar
-   - This usually means SysDVR is in the wrong streaming mode, use the SysDVR Settings homebrew on your console to switch between modes. Remember to resume the game and waiting a few seconds after switching.
+   - This usually means SysDVR is in the wrong streaming mode or not running, use the SysDVR Settings homebrew on your console to switch between modes. Remember to resume the game and waiting a few seconds after switching.
    - For USB streaming: Is the driver set up correctly ? scroll down to the `Streaming via USB doesn't work` issue, if you're using an USB hub try connecting the console to a main port of your PC.
    - For network streaming: Your router or firewall may be blocking communication (common in wifi hotspots)
 - You get errors about missing files such as avcodec, SDL2 or other DLL files
    - Your problem is related to your setup, you may need to install msvc libraries on windows or the ffmpeg and sdl packages on linux and mac, scroll down to the various libraries and DLLs issues
-- A lot of scrolling text appears on screen: means that SysDVR is correctly transmitting data.
-   - Your problem is related to your video player, scroll down to the issue about DLLs
+- A lot of scrolling text appears on screen
+   - It means that SysDVR is correctly transmitting data, your problem is related to your video player, scroll down to the issue about DLLs
 - No new text appears or you get `timeout error`: means that SysDVR-client is not receiving any data.
    - This usually means that the game you're trying to stream is not compatible. You can't stream if the game doesn't support video recording (long press of the capture button). You can't stream while you're in the home menu or any other system application. Ony games are supported.
    - For USB streaming: Is the driver set up correctly ? scroll down to the `Streaming via USB doesn't work` issue, if you're using an USB hub try connecting the console to a main port of your PC.
