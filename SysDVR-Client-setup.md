@@ -9,7 +9,7 @@ Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), download 
 - `SysDVR-Client.exe` that's the actual client. It's a command line application so may be a little hard to use for some users.
 - `SysDVR-ClientGUI.exe` this is a graphical launcher for SysDVR-Client, this is Windows-only and it's meant to make things easier for less experienced users.
 
-To run SysDVR-Client you need to install [.NET 5](https://dotnet.microsoft.com/download).\
+To run SysDVR-Client you need to install [.NET 5](https://dotnet.microsoft.com/download). **On Windows make sure to download the x64 version**.\
 Note that .NET framework is not the same thing and will not work. On linux and mac don't use mono, download .NET 5 for your OS.
 
 **On windows you may need to install latest MSVC libs** from [Microsoft](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads), both x86 and x64.
