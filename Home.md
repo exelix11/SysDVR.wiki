@@ -15,11 +15,11 @@ The first step is to [set up SysDVR on your console](https://github.com/exelix11
 
 Now you have to choose a streaming mode, currently there are three available:
 - **TCP Bridge (recommended)**: Stream with max possible quality via network. 
-   - [Setup SysDVR-Client on your pc](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup)
+   - [Setup SysDVR-Client on your pc](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup) (Only the first time)
    - Then follow the [TCP Bridge guide](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode)
 - **USB**: Stream with max possible quality via USB, doesn't work when docked.
-   - [Setup SysDVR-Client on your pc](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup)
-   - [Install the custom USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver)
+   - [Setup SysDVR-Client on your pc](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup) (Only the first time)
+   - [Install the custom USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver) (Only the first time)
    - Then follow the [USB streaming guide](https://github.com/exelix11/SysDVR/wiki/USB-streaming)
 - **Simple network mode**: Stream with ok quality via network directly to a video player. This mode doesn't require the client app so you can stream to your phone or smart tv but it may have high latency or not look as good as the others. 
    - Follow the [simple network mode guide](https://github.com/exelix11/SysDVR/wiki/Network-RTSP-mode-(default-mode))
