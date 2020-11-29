@@ -42,7 +42,7 @@ This is because the USB interface is being used by SysDVR, if you're using the f
 
 # Streaming Issues
 ### Streaming via USB doesn't work, nothing happens or i get timeout errors
-Try again the [USB setup](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup#usb-driver-setup).\
+Try again the [USB setup](https://github.com/exelix11/SysDVR/wiki/USB-Driver).\
 On Windows make sure you installed the `WinUsb` driver, the previous versions of SysDVR required `libusb-win32` but it has been changed to improve performances, you'll have to setup the driver again.\
 If it still doesn't work try using the `Force LibUsb backend` option in the GUI or `--no-winusb` command line argument
 
