@@ -1,10 +1,11 @@
-This is the simplest to setup but requires a very strong connection between the PC and your console. For this you need just your console and a video player, SysDVR-Client is not needed.
+This is the simplest to setup but requires a very strong connection between the PC and your console. For this you need just your console and a video player that supports RTSP, SysDVR-Client is not needed. For better quality you should try [TCP Bridge](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode).
 
-Select `Simple network mode` in the SysDVR Settings homebrew and you're ready to go.
+1) Launch the SysDVR Settings homebrew on your console and select `Simple network mode`.
+2) Launch a **compatible game**.
+3) Open your video player and connect to `rtsp://<SwitchIpAddress>:6666/`, replace `<SwitchIpAddress>` with the IP address of your console, you can find it in the settings.
 
-Now **launch a compatible game**.
-
-To begin streaming open a terminal/command prompt in the mpv directory and run `mpv rtsp://<SwitchIpAddress>:6666/`, replace `<SwitchIpAddress>` with the IP address of your console, you can find it in the settings.
+### Recommended player on windows
+On windows i use [mpv](https://mpv.io/). After downloading it open a cmd in its folder and run `mpv rtsp://<SwitchIpAddress>:6666/`.
 
 **How do i open a command prompt in the mpv directory on windows ?**
 ![](https://media.discordapp.net/attachments/643455945854156831/705706723771678761/s2.gif) \
