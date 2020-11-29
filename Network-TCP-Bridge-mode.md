@@ -17,3 +17,5 @@ You can find your console IP address in the settings.
 Launch it like: `SysDVR-Client bridge <switch ip address>`, replace `<switch ip address>` with your console IP address, no port is needed.
 
 You can specify `--no-audio` and `--no-video` at the end to disable one of the streams.
+
+If you don't like the built-in video player you can stream to a different one using one of the [external player options](https://github.com/exelix11/SysDVR/wiki/Advanced-tips#streaming-with-different-players).
