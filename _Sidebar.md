@@ -3,7 +3,7 @@
 ## Setup
    - [Setting up SysDVR](https://github.com/exelix11/SysDVR/wiki/Setting-up-SysDVR)
    - [Setting up SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup)
-      - [USB driver](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup#usb-driver-setup)
+      - [USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver)
 ## Streaming
    - [Simple network mode](https://github.com/exelix11/SysDVR/wiki/Network-RTSP-mode-(default-mode))
    - [Network TCP Bridge mode](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode)
