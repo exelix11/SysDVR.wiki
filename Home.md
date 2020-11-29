@@ -11,15 +11,19 @@ Before starting here's a few info to keep in mind:
    - Stable connection means good WiFi signal strength on both pc and switch, NOT your internet speed
 
 ## Getting started
-To get streaming as fast as possible do the following steps:
-1) [Setting up SysDVR](https://github.com/exelix11/SysDVR/wiki/Setting-up-SysDVR)
-2) [Setting up SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup) you won't need to setup the USB driver for this
-3) Then stream with [Network TCP Bridge mode](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode)
+The first step is to [set up SysDVR on your console](https://github.com/exelix11/SysDVR/wiki/Setting-up-SysDVR).
 
-This is the best mode to get started, [Simple network mode](https://github.com/exelix11/SysDVR/wiki/Network-RTSP-mode-(default-mode)) is even easier as it doesn't require SysDVR-Client but it may not perform as good.
+Now you have to choose a streaming mode, currently there are three available:
+- **TCP Bridge (recommended)**: Stream with max possible quality via network. 
+   - [Setup SysDVR-Client on your pc](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup)
+   - Then follow the [TCP Bridge guide](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode)
+- **USB**: Stream with max possible quality via USB, doesn't work when docked.
+   - [Setup SysDVR-Client on your pc](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup)
+   - [Install the custom USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver)
+   - Then follow the [USB streaming guide](https://github.com/exelix11/SysDVR/wiki/USB-streaming)
+- **Simple network mode**: Stream with ok quality via network directly to a video player. This mode doesn't require the client app so you can stream to your phone or smart tv but it may have high latency or not look as good as the others. 
+   - Follow the [simple network mode guide](https://github.com/exelix11/SysDVR/wiki/Network-RTSP-mode-(default-mode))
 
 **In case of issues read the [troubleshooting page](https://github.com/exelix11/SysDVR/wiki/Troubleshooting)**
-
-You can find guides for the other streaming modes in the index on the right or the bottom of the page if you're using a mobile device.
 
 Is something missing in the guide ? You can find the old guide in the [readme history](https://github.com/exelix11/SysDVR/blob/9566c17b75716b68ea6a610b1006e4bcef3c0851/readme.md) and [wiki revisions](https://github.com/exelix11/SysDVR/wiki/Home/_history)
