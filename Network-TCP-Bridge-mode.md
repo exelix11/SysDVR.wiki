@@ -1,10 +1,6 @@
 To use this mode you must [setup SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup), the USB driver is not needed.
 
-In this mode SysDVR will send video and audio data to SysDVR-Client and it will relay both as an RTSP server.
-
-There are two advantages with this approach, first you can choose to stream only one channel (so it will get more bandwidth) and second all the transmission overhead is handled by you pc so it does perform better, especially when the connection isn't excellent.
-
-To use this mode select `TCP Bridge` mode in SysDVR Settings.
+To use this mode select `TCP Bridge` mode in SysDVR Settings on your console.
 
 Now **launch a compatible game** and connect with the client in one of the following ways.
 
