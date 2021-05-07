@@ -1,6 +1,6 @@
 To use this mode you must [setup SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup) and the custom [USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver).
 
-To stream via USB select `USB` mode in SysDVR Settings.
+To stream via USB select `USB` mode in SysDVR Settings on your console.
 
 Now **launch a compatible game** and connect with the client in one of the following ways.
 
