@@ -6,6 +6,7 @@ Before starting here's a few info to keep in mind:
 - To use SysDVR your console must be hacked, as in be running a CFW
 - Users reported that SysDVR doesn't seem to cause bans, either way I recommend not connecting to the internet at all while running a CFW
 - Only games that support video recording (long press of the capture button) are compatible with SysDVR
+    - There is an [experimental patch](https://github.com/exelix11/dvr-patches) to enable support for all games, use it at your own risk
 - To stream homebrew you must launch a game that supports video recording with title takeover, aka keeping R pressed while launching the game will actually launch the homebrew launcher
 - Stream quality depends heavily on the environment, you need a good usb wire or a stable connection
    - Stable connection means good WiFi signal strength on both pc and switch, NOT your internet speed
