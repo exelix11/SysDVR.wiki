@@ -14,6 +14,7 @@ Try streaming either in **USB or TCP Bridge mode** but enable `Show advanced opt
    - For USB streaming: Is the driver set up correctly ? scroll down to the `Streaming via USB doesn't work` issue, if you're using an USB hub try connecting the console to a main port of your PC.
    - For network streaming: Your router or firewall may be blocking communication (common in wifi hotspots)
 - You get errors about missing files such as avcodec, SDL2 or other DLL files
+   - Install the 64 bit version of dotnet, if you still get the 32 bit warning read [this](#i-installed-the-64-bit-version-of-dotnet-but-sysdvr-warns-about-being-the-32-bit-version)
    - Your problem is related to your setup, you may need to install msvc libraries on windows or the ffmpeg and sdl packages on linux and mac, scroll down to the various libraries and DLLs issues
 - A lot of scrolling text appears on screen
    - It means that SysDVR is correctly transmitting data, your problem is related to your video player, scroll down to the issue about DLLs
@@ -25,7 +26,7 @@ Try streaming either in **USB or TCP Bridge mode** but enable `Show advanced opt
 # Console Issues
 ### Is my game compatible ?
 Long press the capture button: If you can record a video then the game is compatible. \
-Some games allow capturing videos only in certain sections then you can stream with SysDVR only during those.
+Some games allow capturing videos only in certain sections then you can stream with SysDVR only during those. You can try downloading [dvr-paches](https://github.com/exelix11/dvr-patches/) to enable streaming for every game.
 
 ### After copying the sysmodule to the sd atmosphere won't boot anymore
 This happens if you have too many sysmodules or ones particulary heavy like sysftpd, remove them to launch SysDVR.\
@@ -37,10 +38,16 @@ If you're using the full version SysDVR launches ~20 seconds after console boot,
 SysDVR USB-Only version doesn't support the settings app. \
 In case you copied SysDVR with the console on you have to reboot for it to launch.
 
-### Homebrews using USB like GoldLeaf or Twilli or nxmtp won't launch anymore
+### Homebrew using USB like GoldLeaf or Twilli or nxmtp won't launch anymore
 This is because the USB interface is being used by SysDVR, if you're using the full version you can swith streaming modes using the SysDVR Settings homebrew included in the zip.
 
 # Streaming Issues
+### I installed the 64 bit version of dotnet but sysdvr warns about being the 32 bit version
+This usually means you installed both versions and the 32 bit one is taking priority, do the following:
+1) Open the PATH environment variable editor [random tutorial from google](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
+2) You should see two entries like `C:\program files x86\dotnet\` and `C:\program files\dotnet\`, delete **only** the x86 one
+3) Click OK to save, now everything should work.
+
 ### Streaming via USB doesn't work, nothing happens or i get timeout errors
 Try again the [USB setup](https://github.com/exelix11/SysDVR/wiki/USB-Driver).\
 On Windows make sure you installed the `WinUsb` driver, the previous versions of SysDVR required `libusb-win32` but it has been changed to improve performances, you'll have to setup the driver again.\
