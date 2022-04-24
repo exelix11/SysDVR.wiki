@@ -1,6 +1,8 @@
 Low-Latency streaming works only when using [TCP Bridge](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode) or [USB streaming](https://github.com/exelix11/SysDVR/wiki/USB-streaming) modes.
 
-Since version 5.0 SysDVR-Client will stream with its built-in player in low latency mode by default. The steps explained here are only for RTSP or [stdin interfaces](https://github.com/exelix11/SysDVR/wiki/Advanced-tips) to stream to other players.
+**Do not use these**, since version 5.0 SysDVR-Client will stream with its built-in player in low latency mode by default and it's much easier to setup.
+
+The steps explained here are only for RTSP or [stdin interfaces](https://github.com/exelix11/SysDVR/wiki/Advanced-tips) to stream to other players.
 
 # Video and audio low latency
 
