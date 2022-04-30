@@ -24,8 +24,6 @@ After installing you may need to unplug and plug back in your console for the ne
 ## Driver setup on linux and mac
 Installing the libusb library should be enough, it is most likely already installed on your pc. 
 
-**M1 macs currently don't seem to support usb streaming, this is being tracked in [#166](https://github.com/exelix11/SysDVR/issues/166)**
-
 In case you get errors try installing it from your package manager: 
 - `sudo apt install libusb-1.0-0` for Ubuntu, on other distros it depends on your package manager but you should be able to figure it out on your own ;)
 - `brew install libusb` for Mac
