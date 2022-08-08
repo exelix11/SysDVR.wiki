@@ -7,6 +7,8 @@ Now **launch a compatible game** and connect with the client in one of the follo
 ### SysDVR-ClientGUI (Windows only)
 Select `USB (requires setting up USB drivers)` and click launch.
 
+If this is the first time you are using SysDVR you may be prompted to install the driver, click yes and follow through the steps, it may take a few minutes just be patient. If everything went correctly **unplug the console**, wait a few seconds then try streaming again.
+
 ### SysDVR-Client
 Launch `SysDVR-Client usb` to begin streaming.
 
