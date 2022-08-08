@@ -8,18 +8,15 @@ If you did this before version 4.0 you must do it again as the USB implementatio
 
 If you have the full version of SysDVR **before continuing launch the SysDVR Settings homebrew on your switch and switch to `USB` streaming mode**.
 ## Driver setup on windows
-Plug your switch in the computer and launch [zadig](https://zadig.akeo.ie/).
+Plug your switch in the computer and launch `SysDVR-ClientGUI.exe`.
 
-If you never installed a driver for SysDVR before you should see two devices called `SysDVR - Video (Interface 0)` and `SysDVR - Audio (Interface 1)`, install the `WinUSB` driver for both of them.
+Select `USB (requires setting up USB drivers)` and click launch.
 
-If you installed the old LibUsb driver you may see only one `SysDVR (Nintendo Switch)` device, replace its driver by installing `WinUSB`.
+If this is the first time you are using SysDVR you will be prompted to install the driver, click yes and follow through the steps. It may take a few minutes just be patient.
 
-**If you see a device called just `Nintendo Switch` SysDVR is not running, double check your setup.** \
-If you don't see the SysDVR device in the devices list try selecting `List all devices` in the `Options` menu.
+**If you don't see the driver install prompt and USB straming doesn't work you probably have an old version of SysDVR-Client**
 
-**Before installing make sure the target device USB ID is `057e 3006`**, if it's different the sysmodule may not be running, try waiting a bit (it should start around 20 seconds after the console boot) or check again your setup.
-
-After installing you may need to unplug and plug back in your console for the new driver to start working, in case of issues try rebooting your pc.
+If everything went correctly **unplug the console for a few seconds**, the driver is now installed and you can stream via USB.
 
 ## Driver setup on linux and mac
 Installing the libusb library should be enough, it is most likely already installed on your pc. 
