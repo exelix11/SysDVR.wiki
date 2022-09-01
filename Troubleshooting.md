@@ -1,8 +1,3 @@
-# Asking for help
-Before opening an issue or asking for help on [discord](https://discord.gg/rqU5Tf8) check if yours is one of the following common issues.\
-If this doesn't help make sure to provide the **full error message and informations about your setup** (such as windows version, switch firmware, CFW version and everything else that may be useful) when asking for support.\
-In particular post the result of [Streaming doesn't work, where is the problem ?](https://github.com/exelix11/SysDVR/wiki/Troubleshooting#streaming-doesnt-work-where-is-the-problem-)
-
 # Version issues
 Make sure SysDVR on your console and SysDVR-Client on your pc are the same version. Eg if you use SysDVR 5.0 and SysDVR-Client 4.0 **it won't work**. When updating update both the sysmoudle on your console sd and the client on your pc, don't forget to reboot your console.
 
@@ -72,3 +67,6 @@ Make sure the connection between the console and your pc is good enough, if stre
 
 ### When using `Simple network mode` there's a lot of delay or it increses over time
 Mpv will use a cache buffer to avoid lag when the connection drops some packets but this increases delay, you can disable it by using `--cache=no --cache-secs=0`, if this doesn't solve the issue likely your connection is not good enough for streaming.
+
+# Asking for help
+If nothing in this page helped you can ask for help on [discord](https://discord.gg/rqU5Tf8) or open an issue on github. Be patient as there are not many people active for support so replies may take up to a few days.
