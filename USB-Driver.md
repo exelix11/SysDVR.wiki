@@ -32,3 +32,8 @@ cd /lib/x86_64-linux-gnu
 sudo ln -s libusb-1.0.so.0 libusb-1.0.so
 ```
 (Example commands, change the paths with the one you find on your pc)
+
+### Creating Udev rules
+On some linux distros you will have to create Udev rules to allow SysDVR-client to connect to SysDVR without root, you will have to google how to do that on your distro, you will need the following information:
+
+SysDVR Usb device vid is `0x057e` and pid is `0x3006`
