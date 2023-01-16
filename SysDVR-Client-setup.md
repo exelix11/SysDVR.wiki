@@ -18,7 +18,7 @@ Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), download 
 The install commands are for the default Ubuntu package manager, if you use a different distro you'll have to find equivalent commands on your own.
 
 1) Download and install [.NET](https://dotnet.microsoft.com/download).
-   - You need .NET 6, mono and .NET core will not work
+   - You need .NET 6 or newer, mono and .NET core will not work
    - Microsoft provides packages for the most common package managers and distros
 2) Install ffmpeg `sudo apt install ffmpeg`
 3) Install SDL2 `sudo apt install libsdl2-dev`
@@ -28,8 +28,10 @@ The install commands are for the default Ubuntu package manager, if you use a di
 The install commands use brew, if you use a different package manager you'll have to find equivalent commands on your own.
 
 1) Download and install [.NET](https://dotnet.microsoft.com/download).
-   - You need .NET 6, mono and .NET core will not work
+   - You need .NET 6 or newer, mono and .NET core will not work
+   - You must install the native .NET version for your device: if you have an apple silicon mac download the arm64 version, if you have an intel mac download the x64 version. Running SysDVR with rosetta **will not work**
 2) Install ffmpeg `brew install ffmpeg`
 3) Install SDL2 `brew install SDL2`
-4) You should be ready, check if it works by running `dotnet SysDVR-Client.dll --help`
+4) Install libusb `brew install libusb`
+5) You should be ready, check if it works by running `dotnet SysDVR-Client.dll --help`
 
