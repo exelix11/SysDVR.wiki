@@ -12,3 +12,8 @@ On windows i use [mpv](https://mpv.io/). After downloading it open a cmd in its 
 (this gif shows the SysDVR-client folder, you need to do it in the folder that contains mpv)
 
 *Note for windows 10 users:* In the past i recommended to use windows 10 hotspot mode in case you don't have a LAN adapter, turns out that windows firewall may block the data from the switch when using certain players, as a workaround you can try a different player or **temporarily** disable windows firewall while streaming. 
+
+## RTSP over TCP and UDP 
+The SysDVR server supports both RTSP over TCP and UDP, this usually doesn't matter but I've found different programs will connect using different modes, eg. mpv will always use TCP while obs will try UDP first and then TCP. Depending on your network environment you can find one to perform worse than the other so you'll have to test which one works best for you.
+
+In mpv you can force udp mode by running `mpv rtsp://<SwitchIpAddress>:6666/ --rtsp-transport=udp`.

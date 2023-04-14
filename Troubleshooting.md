@@ -4,16 +4,17 @@ When updating update both the sysmoudle on your console sd and the client on you
 
 # Streaming doesn't work, where is the problem ?
 Try the following: attempt to stream but enable `Show advanced options` and then `Log transfer info` in the GUI (add `--print-stats` if you're launching from the command line) to the command line, what do you see ?
-- If you see a connection error like `device refused the connection`, `device not found` or similar
+- If you see a connection error like `device refused the connection` or `device not found` or similar
    - First of all Reboot your console to be safe, then launch a compatible game (or use [dvr-patches](https://github.com/exelix11/dvr-patches))
    - Ensure SysDVR on the console is in the right mode, open the SysDVR Settings homebrew on your console to switch between modes. After switching, launch in a compatible game.
-   - For USB streaming: Try to [reinstall the USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver), then **unplug the console** and try again. 
+   - For USB streaming: Try to [reinstall the USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver), then **unplug the console** and try again. Try a different USB port on your pc and a different cable. Don't use USB C to USB C cables, they are known to cause issues.
    - For network streaming: Your router or firewall may be blocking communication, public hotsposts like school wifi won't work.
 - You get errors about missing files such as avcodec, SDL2 or other DLL files
-   - Install the [64 bit version of dotnet](https://dotnet.microsoft.com/en-us/download), if you still get the 32 bit warning read [remove it from PATH](#i-installed-the-64-bit-version-of-dotnet-but-sysdvr-warns-about-being-the-32-bit-version)
+   - On apple silicon macs install native arm .NET and not the intel version
+   - On Windows install the [64 bit version of dotnet](https://dotnet.microsoft.com/en-us/download), if you still get the 32 bit warning read [remove it from PATH](#i-installed-the-64-bit-version-of-dotnet-but-sysdvr-warns-about-being-the-32-bit-version)
    - Make sure you correctly extraxted the release archive, on windows all dll files should be included.
    - On windows: See [installing MSVC redistributables](#Install-MSVC-Redistributables)
-   - On mac and linxu: See [installing native dependencies](#Installing-native-dependencies)
+   - On mac and linxu: try again [installing native dependencies](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup)
 - No new text appears or you get `timeout error`: means that SysDVR-client is not receiving any data.
    - This means that the game you're trying to stream is not compatible. You can't stream if the game doesn't support video recording (long press of the capture button). You can't stream while you're in the home menu or any other system application, ony games are supported.
    - To stream incompatible games try installing [dvr-patches](https://github.com/exelix11/dvr-patches)
@@ -29,7 +30,7 @@ Some games allow capturing videos only in certain sections then you can stream w
 
 ### After copying the sysmodule to the sd atmosphere won't boot anymore
 This happens if you have too many sysmodules or ones particulary heavy like sysftpd, remove them to launch SysDVR.\
-If you really need other sysmodules at the same time you can try using the USB-Only version as it uses less memory (300K vs 1.1MB)\
+If you really need other sysmodules at the same time you can try using the USB-Only version as it uses less memory.
 To remove SysDVR delete the `/atmosphere/contents/00FF0000A53BB665` folder, to remove other sysmodules if you're not sure about the right ID delete the whole `/atmosphere` folder and download a fresh copy of atmosphere.
 
 ### The SysDVR-settings app says that SysDVR isn't running but i've set it up correctly
@@ -50,15 +51,6 @@ This usually means you installed both versions and the 32 bit one is taking prio
 2) You should see two entries like `C:\program files x86\dotnet\` and `C:\program files\dotnet\`, delete **only** the x86 one
 3) Click OK to save, now everything should work.
 
-### Streaming via USB doesn't work, nothing happens or i get timeout errors
-Try again the [USB setup](https://github.com/exelix11/SysDVR/wiki/USB-Driver).\
-If that doesn't work try installing manually the `WinUsb` driver with [Zadig](https://zadig.akeo.ie/): Once you open zadig select show all devices, you should see two devices called SysDVR video and audio, install `WinUsb` to the both of them, then unplug the console.
-If it still doesn't work try installing `libusb-win32` and using the `Force LibUsb backend` option in the GUI or `--no-winusb` command line argument
-
-### Installing native dependencies
-SysDVR releases include all DLLs needed for Windows, on mac and linux you'll have to manually install them.
-SysDVR-Client needs `ffmpeg` (or `libavcodec-dev`), `libusb` and `libsdl2-dev`.
-
 ### Install MSVC Redistributables
 Some of the included components require installing [Microsoft VC++ libs](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads), depending on your Windows version you may need the x86 or x64 version (or both)
 
@@ -70,6 +62,11 @@ Make sure the connection between the console and your pc is good enough, if stre
 
 ### When using `Simple network mode` there's a lot of delay or it increses over time
 Mpv will use a cache buffer to avoid lag when the connection drops some packets but this increases delay, you can disable it by using `--cache=no --cache-secs=0`, if this doesn't solve the issue likely your connection is not good enough for streaming.
+
+### Manual driver installation on Windows
+1) Download [Android's ADB USB Driver from Google](https://dl.google.com/android/repository/usb_driver_r13-windows.zip) and extract all files to a folder.
+2) The extracted folder should contain a folder called `usb_driver`, inside of it there is a file named `android_winusb.inf`.
+3) Right click on `android_winusb.inf` and select `Install`.
 
 # Asking for help
 If nothing in this page helped you can ask for help on [discord](https://discord.gg/rqU5Tf8) or open an issue on github. Be patient as there are not many people active for support so replies may take up to a few days.

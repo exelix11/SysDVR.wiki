@@ -1,4 +1,4 @@
-To use this mode you must [setup SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup) and the custom [USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver).
+To use this mode you must [setup SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup) and then the [USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver).
 
 To stream via USB select `USB` mode in SysDVR Settings on your console.
 
@@ -13,6 +13,5 @@ If this is the first time you are using SysDVR you may be prompted to install th
 Launch `SysDVR-Client usb` to begin streaming.
 
 You can specify `--no-audio` and `--no-video` at the end to disable one of the streams.
-
 
 If you don't like the built-in video player you can stream to a different one using one of the [external player options](https://github.com/exelix11/SysDVR/wiki/Advanced-tips#streaming-with-different-players).

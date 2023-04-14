@@ -20,7 +20,7 @@ Since version 5.0 the client includes a built-in video player for best performan
 
 These can also be set by enabling the advanced options in SysDVR-Client GUI.
 
-There are more command line options, you can see them by running `dotnet SysDVR-Client.dll --help`
+There are more command line options, you can see them by running `SysDVR-Client --help`
 
 ## Streaming setups
 The best streaming setups i can think of, from best to worse, are: 
@@ -28,14 +28,17 @@ The best streaming setups i can think of, from best to worse, are:
 2) Switch and PC connected via lan to the same router.
 3) Switch connected to a near 5GHz router and PC connected via lan.
 
-## Libusb on windows
-Since SysDVR 4.0 the client has a custom WinUsb backend to improve USB performances on windows, due to protocol differences it won't work with libusb, if you're on windows and installed the `libusb-win32` driver you can force it by selecting `Force LibUsb backend` in the GUI or by adding `--no-winusb` to the command line.
+## Streaming with OBS
 
-## RTSP over TCP and UDP 
-This is especially important for simple network mode. \
-The SysDVR server supports both RTSP over TCP and UDP, this usually doesn't matter but I've found different programs will connect using different modes, eg. mpv will always use TCP while obs will try UDP first and then TCP. Depending on your network environment you can find one to perform worse than the other so you'll have to test which one works best for you.
+**Since SysDVR 5 it's recommended to stream with SysDVR-Client and then capture the screen with OBS for better performances. What is explained here should still work but it's not recommended**
 
-In mpv you can force udp mode by running `mpv rtsp://<SwitchIpAddress>:6666/ --rtsp-transport=udp`.
+Now that RTSP has been implemented you can just add SysDVR as a media source in OBS.
+
+Launch RTSP streaming like you usually do, if you use SysDVR-ClientGUI don't select an mpv path when launching.
+
+In OBS add a new media source and untick local file, then type `rtsp://<ip address>:6666/` and depeding on your streaming mode replace `<ip address>` with:
+- `127.0.0.1` If you're using SysDVR-Client for [TCP Bridge](https://github.com/exelix11/SysDVR/wiki/Network-TCP-Bridge-mode) or [USB streaming](https://github.com/exelix11/SysDVR/wiki/USB-streaming).
+- Your console IP address if you're using [Simple network mode](https://github.com/exelix11/SysDVR/wiki/Network-RTSP-mode-(default-mode))
 
 ## Multiple client instances over RTSP
 You can stream multiple consoles to the same pc by launching SysDVR-Client multiple times, for RTSP you have to change the port by adding the `--rtsp-port <port number>` option to the command line. This is not supported in the GUI.
