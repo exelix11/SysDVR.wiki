@@ -64,7 +64,7 @@ Make sure the connection between the console and your pc is good enough, if stre
 Mpv will use a cache buffer to avoid lag when the connection drops some packets but this increases delay, you can disable it by using `--cache=no --cache-secs=0`, if this doesn't solve the issue likely your connection is not good enough for streaming.
 
 ### Manual driver installation on Windows
-1) Download [Android's ADB USB Driver from Google](https://dl.google.com/android/repository/usb_driver_r13-windows.zip) and extract all files to a folder.
+1) Download [Android's ADB USB Driver from Google](https://developer.android.com/studio/run/win-usb) or [direct link](https://dl.google.com/android/repository/usb_driver_r13-windows.zip) and extract all files to a folder.
 2) The extracted folder should contain a folder called `usb_driver`, inside of it there is a file named `android_winusb.inf`.
 3) Right click on `android_winusb.inf` and select `Install`.
 
