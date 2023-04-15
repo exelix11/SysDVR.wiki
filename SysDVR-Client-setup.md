@@ -2,10 +2,13 @@ SysDVR-Client is a PC application that acts as a bridge between SysDVR and your 
 
 If you encounter any issue check the [troubleshooting page](https://github.com/exelix11/SysDVR/wiki/Troubleshooting)
 
-# Setting up SysDVR-Client
-Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), download and extract the `SysDVR-Client.7z` file, among the various files it contains two executables:
-- `SysDVR-Client.exe` this is the actual client. It's a command line application and requires to be launched via terminal or cmd on Windows.
+# Downloading SysDVR-Client
+Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases), download and extract the `SysDVR-Client.7z` file, it's a single release that works an all the supported operating systems. \
+Among the various files it contains two executables:
+- `SysDVR-Client.exe` (or `SysDVR-Client.dll` on linux and mac) this is the actual client. It's a command line application and requires to be launched via terminal or cmd on Windows.
 - `SysDVR-ClientGUI.exe` this is a GUI launcher for SysDVR-Client, this is Windows-only and it's meant to make things easier for less experienced users.
+
+Since 5.5 the releases also contain the `SysDVR-Client.flatpak` file, this is a [flatpak package](https://flatpak.org/) that can be used to easily install SysDVR-Client on linux.
 
 ## Windows setup
 1) Download and install latest [.NET](https://dotnet.microsoft.com/download). **Make sure to get the x64 version**.
@@ -28,7 +31,7 @@ Arm devices such as Raspberry Pi 3 and 4 are supported only with manual install,
 
 You can now launch SysDVR-Client by running `flatpak run com.github.exelix11.sysdvr`, if you want you can create an alias for it.
 
-**Note that the guide uses `SysDVR-Client` to launch the client, since you installed it from flatpack you will have to use `flatpak run com.github.exelix11.sysdvr` instead**
+**Note that the guide uses `SysDVR-Client` to launch the client, since you installed it from flatpak you will have to use `flatpak run com.github.exelix11.sysdvr` instead**
 
 ### Mnaual install
 
