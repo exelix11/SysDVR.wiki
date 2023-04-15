@@ -6,7 +6,7 @@ In order to use standard drivers SysDVR now presents itself as an android device
 
 If you did this before version 5.5 you must do it again as the USB implementation changed. 
 
-If you have the full version of SysDVR **before continuing launch the SysDVR Settings homebrew on your switch and switch to `USB` streaming mode**.
+If you have the full version of SysDVR **before continuing launch the SysDVR Settings homebrew on your console and switch to `USB` streaming mode**.
 
 Avoid using an USB C to USB C cable, those are known to cause issues and suppot varies from device to device, prefer a standard USB A to USB C cable instead.
 
