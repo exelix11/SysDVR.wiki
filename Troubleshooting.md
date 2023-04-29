@@ -45,7 +45,7 @@ If you just updated SysDVR reboot your console, sysmodules are reloaded only on 
 This is because the USB interface is being used by SysDVR, if you're using the full version you can swith streaming modes using the SysDVR Settings homebrew included in the zip.
 
 # Streaming Issues
-### I installed the 64 bit version of dotnet but sysdvr warns about being the 32 bit version
+### The installed .NET version is 32 bit
 This usually means you installed both versions and the 32 bit one is taking priority, do the following:
 1) Open the PATH environment variable editor [random tutorial from google](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
 2) You should see two entries like `C:\program files x86\dotnet\` and `C:\program files\dotnet\`, delete (or move at the end of the list) **only** the x86 one
