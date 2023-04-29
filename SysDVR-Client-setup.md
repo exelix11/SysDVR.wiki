@@ -11,7 +11,7 @@ Among the various files it contains two executables:
 Since 5.5 the releases also contain the `SysDVR-Client.flatpak` file, this is a [flatpak package](https://flatpak.org/) that can be used to easily install SysDVR-Client on linux.
 
 ## Windows setup
-1) Download and install latest [.NET](https://dotnet.microsoft.com/download). **Make sure to get the x64 version**.
+1) Download and install latest [.NET](https://dotnet.microsoft.com/download). **Make sure to get the x64 version [direct link](https://aka.ms/dotnet/6.0/windowsdesktop-runtime-win-x64.exe)**.
    - You must install .NET 6 or newer, older versions like framework or 5 won't work.
 2) This is not always needed but you may need to install latest **x64** MSVC libs from [Microsoft](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads)
 3) You should be ready, launch SysDVR-Client.exe from cmd or double click SysDVR-ClientGUI.
