@@ -48,7 +48,8 @@ This is because the USB interface is being used by SysDVR, if you're using the f
 ### I installed the 64 bit version of dotnet but sysdvr warns about being the 32 bit version
 This usually means you installed both versions and the 32 bit one is taking priority, do the following:
 1) Open the PATH environment variable editor [random tutorial from google](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
-2) You should see two entries like `C:\program files x86\dotnet\` and `C:\program files\dotnet\`, delete **only** the x86 one
+2) You should see two entries like `C:\program files x86\dotnet\` and `C:\program files\dotnet\`, delete (or move at the end of the list) **only** the x86 one
+   - If you only see `C:\program files x86\dotnet\` and not the other one it means you did not install 64-bit .NET, [install it first](https://aka.ms/dotnet/6.0/windowsdesktop-runtime-win-x64.exe)
 3) Click OK to save, now everything should work.
 
 ### Install MSVC Redistributables
