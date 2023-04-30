@@ -3,7 +3,7 @@ Make sure SysDVR on your console and SysDVR-Client on your pc are the same versi
 When updating update both the sysmoudle on your console sd and the client on your pc, **don't forget to reboot your console**.
 
 # Streaming doesn't work, where is the problem ?
-Try the following: attempt to stream but enable `Show advanced options` and then `Log transfer info` in the GUI (add `--print-stats` if you're launching from the command line) to the command line, what do you see ?
+Try the following: attempt to stream but enable `Show advanced options` and then `Log transfer info` in the GUI (add `--debug stats` if you're launching from the command line) to the command line, what do you see ?
 - If you see a connection error like `device refused the connection` or `device not found` or similar
    - First of all Reboot your console to be safe, then launch a compatible game (or use [dvr-patches](https://github.com/exelix11/dvr-patches))
    - Ensure SysDVR on the console is in the right mode, open the SysDVR Settings homebrew on your console to switch between modes. After switching, launch in a compatible game.
@@ -59,6 +59,7 @@ Some of the included components require installing [Microsoft VC++ libs](https:/
 Before starting to show anything the video player needs to aqcuire a keyframe, this usually happens automatically every ~2 seconds but for games where the screen is mostly static like 2D platformers this may take some time. A simple fix is to move the game camera around so the console emits a keyframe.
 
 ### The video is laggy or there are a lot of glitches
+Try enabling advanced options in the GUI and enabling `Ignore Audio/Video sync`, from the command line use `--debug nosync`
 Make sure the connection between the console and your pc is good enough, if streaming via network move both closer to the router or switch to LAN, for USB try using an higher quality wire.
 
 ### When using `Simple network mode` there's a lot of delay or it increses over time
