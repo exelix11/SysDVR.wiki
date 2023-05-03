@@ -50,9 +50,9 @@ You can now launch SysDVR-Client by running `flatpak run com.github.exelix11.sys
 ## MacOS setup
 The install commands use brew, if you use a different package manager you'll have to find equivalent commands on your own.
 
-1) Download and install [.NET](https://dotnet.microsoft.com/download).
+1) Download and install [.NET 6 or newer](https://dotnet.microsoft.com/download).
    - You need .NET 6 or newer, mono and .NET core will not work
-   - You must install the native .NET version for your device: if you have an apple silicon mac download the arm64 version, if you have an intel mac download the x64 version. **Running SysDVR with rosetta will not work**
+   - **Important: if you use an Apple silicon (arm) mac** do NOT install the default intel (x64) version but open the dropdown and download the native arm version ![Dotnet download on arm macos](https://raw.githubusercontent.com/exelix11/SysDVR/master/.github/images/guide_dotnet_m1.jpg)
 2) Install ffmpeg `brew install ffmpeg@5.1.2`
    - This command should work fine most of the times, if you encounter issues you can try to install ffmpeg from source, first uninstall it `brew uninstall ffmpeg` then run `brew install ffmpeg@5.1.2 --build-from-source`
 3) Install SDL2 `brew install SDL2`
