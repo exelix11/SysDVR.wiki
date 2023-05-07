@@ -47,6 +47,8 @@ You can now launch SysDVR-Client by running `flatpak run com.github.exelix11.sys
 
 **Note that the guide uses `SysDVR-Client` to launch the client, since you are not on windows you will have to use `dotnet SysDVR-Client.dll` instead with the terminal opened in the same folder as the extracted zip**
 
+Troubleshooting: user gigglypuff from discord made a MacOS and linux specific troubleshooting page, in case you get errors [check it out](https://gist.github.com/c01dc0ffee/8acbd11bbd4b5c18ba4c5de288deb423)
+
 ## MacOS setup
 The install commands use brew, if you use a different package manager you'll have to find equivalent commands on your own.
 
@@ -61,3 +63,5 @@ The install commands use brew, if you use a different package manager you'll hav
 4) You should be ready, open a terminal in the same folder where you extracted the zip and check if it works by running `dotnet SysDVR-Client.dll --help`
 
 **Note that the guide uses `SysDVR-Client` to launch the client, since you are not on windows you will have to use `dotnet SysDVR-Client.dll` instead with the terminal opened in the same folder as the extracted zip**
+
+Troubleshooting: user gigglypuff from discord made a MacOS and linux specific troubleshooting page, in case you get errors [check it out](https://gist.github.com/c01dc0ffee/8acbd11bbd4b5c18ba4c5de288deb423)
