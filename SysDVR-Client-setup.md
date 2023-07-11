@@ -56,8 +56,8 @@ The install commands use brew, if you use a different package manager you'll hav
    - You need .NET 6 or newer, mono and .NET core will not work
    - **Important: if you use an Apple silicon (arm) mac** do NOT install the default intel (x64) version but open the dropdown and download the native arm version \
 ![Dotnet download on arm macos](https://raw.githubusercontent.com/exelix11/SysDVR/master/.github/images/guide_dotnet_m1.jpg)
-2) Install ffmpeg `brew install ffmpeg@5.1.2`
-   - This command should work fine most of the times, if you encounter issues you can try to install ffmpeg from source, first uninstall it `brew uninstall ffmpeg` then run `brew install ffmpeg@5.1.2 --build-from-source`
+2) Install ffmpeg `brew install ffmpeg@5`
+   - This command should work fine most of the times, if you encounter issues you can try to install ffmpeg from source, first uninstall it `brew uninstall ffmpeg` then run `brew install ffmpeg@5 --build-from-source`
 3) Install SDL2 `brew install SDL2`
 4) Install libusb `brew install libusb`
 4) You should be ready, open a terminal in the same folder where you extracted the zip and check if it works by running `dotnet SysDVR-Client.dll --help`
