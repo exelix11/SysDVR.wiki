@@ -22,7 +22,7 @@ In case of error you can also try to install the [driver manually](https://githu
 ## Driver setup on linux
 1) Install libusb using your package manager, for example on Ubuntu: `sudo apt install libusb-1.0-0`
 2) Install the sysdvr udev rule to allow USB access to the console without root.
-	- As a single command: `sudo wget https://raw.githubusercontent.com/exelix11/SysDVR/master/Client/linux/sysdvr.rules -O /etc/udev/rules.d/99-sysdvr.rules && sudo udevadm control --reload-rules`
+	- As a single command: `sudo wget https://raw.githubusercontent.com/exelix11/SysDVR/master/Client/Platform/Linux/sysdvr.rules -O /etc/udev/rules.d/99-sysdvr.rules && sudo udevadm control --reload-rules`
 	- Or manually: download the udev rule file from [here](https://raw.githubusercontent.com/exelix11/SysDVR/master/Client/linux/sysdvr.rules), move it to `/etc/udev/rules.d/` (you may need to create the folder) and run `sudo udevadm control --reload-rules` to reload the rules
 	- Instructions may vary if you have an uncommon distro, Google is your friend.
 3) Unplug and replug the console, you should now be able to stream via USB without root.
