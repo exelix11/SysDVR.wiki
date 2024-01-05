@@ -12,6 +12,4 @@
 [Troubleshooting](https://github.com/exelix11/SysDVR/wiki/Troubleshooting)
 ## Extra
    - [Advanced options](https://github.com/exelix11/SysDVR/wiki/Advanced-tips)
-   - [Low-latency with different players](https://github.com/exelix11/SysDVR/wiki/Low-latency-streaming)
-   - [Live streaming with OBS](https://github.com/exelix11/SysDVR/wiki/Advanced-tips#Streaming-with-OBS)
    - [60 FPS streaming](https://github.com/exelix11/SysDVR/issues/147)

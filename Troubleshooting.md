@@ -2,27 +2,6 @@
 Make sure SysDVR on your console and SysDVR-Client on your pc are the same version. Eg if you use SysDVR 5.0 and SysDVR-Client 4.0 **it won't work**. \
 When updating update both the sysmoudle on your console sd and the client on your pc, **don't forget to reboot your console**.
 
-# Streaming doesn't work, where is the problem ?
-Try the following: attempt to stream but enable `Show advanced options` and then `Log transfer info` in the GUI (add `--debug stats` if you're launching from the command line) to the command line, what do you see ?
-- If you see a connection error like `device refused the connection` or `device not found` or similar
-   - First of all Reboot your console to be safe, then launch a compatible game (or use [dvr-patches](https://github.com/exelix11/dvr-patches))
-   - Ensure SysDVR on the console is in the right mode, open the SysDVR Settings homebrew on your console to switch between modes. After switching, launch in a compatible game.
-   - For USB streaming: Try to [reinstall the USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver), then **unplug the console** and try again. Try a different USB port on your pc and a different cable. Don't use USB C to USB C cables, they are known to cause issues.
-   - For network streaming: Your router or firewall may be blocking communication, public hotsposts like school wifi won't work.
-- You get errors about missing files such as avcodec, SDL2 or other DLL files
-   - On apple silicon macs install native arm .NET and not the intel version
-   - On Windows install the [64 bit version of dotnet](https://dotnet.microsoft.com/en-us/download), if you still get the 32 bit warning read [remove it from PATH](#i-installed-the-64-bit-version-of-dotnet-but-sysdvr-warns-about-being-the-32-bit-version)
-   - Make sure you correctly extraxted the release archive, on windows all dll files should be included.
-   - On windows: See [installing MSVC redistributables](#Install-MSVC-Redistributables)
-   - On mac and linxu: try again [installing native dependencies](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup)
-- No new text appears or you get `timeout error`: means that SysDVR-client is not receiving any data.
-   - This means that the game you're trying to stream is not compatible. You can't stream if the game doesn't support video recording (long press of the capture button). You can't stream while you're in the home menu or any other system application, ony games are supported.
-   - To stream incompatible games try installing [dvr-patches](https://github.com/exelix11/dvr-patches)
-   - For USB streaming: If you just installed the driver unplug your console and try again, you can also try different USB ports.
-   - For network streaming: Your router or firewall may be blocking communication (common in wifi hotspots)
-- A lot of scrolling text appears on screen
-   - It means that SysDVR is correctly transmitting data.
-
 # Console Issues
 ### Is my game compatible ?
 Long press the capture button: If you can record a video then the game is compatible. \
@@ -42,15 +21,16 @@ In case you copied SysDVR with the console on you have to reboot for it to launc
 If you just updated SysDVR reboot your console, sysmodules are reloaded only on reboot.
 
 ### Homebrew using USB like GoldLeaf or Twilli or nxmtp won't launch anymore
-This is because the USB interface is being used by SysDVR, if you're using the full version you can swith streaming modes using the SysDVR Settings homebrew included in the zip.
+This is because the USB interface is being used by SysDVR, if you're using the full version you can swith streaming modes using the SysDVR Settings homebrew included in the zip. If you are using the USB-Only version you can't use USB homebrews at the same time, and must disable the sysmodule and reboot.
 
 # Streaming Issues
-### The installed .NET version is 32 bit
-This usually means you installed both versions and the 32 bit one is taking priority, do the following:
-1) Open the PATH environment variable editor [random tutorial from google](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/)
-2) You should see two entries like `C:\program files (x86)\dotnet\` and `C:\program files\dotnet\`, delete (or move at the end of the list) **only** the x86 one
-   - If you only see `C:\program files (x86)\dotnet\` and not the other one it means you did not install 64-bit .NET, [install it first](https://aka.ms/dotnet/6.0/windowsdesktop-runtime-win-x64.exe) then close the environment editor and open it again so it updates.
-3) Click OK to save, now everything should work.
+### Network streaming doesn't work
+Make sure you're using the right IP address, you can find it in the console settings. \
+Some routers, especially public hotspots, may block communication between devices, try using a different network. \
+If you're using a firewall make sure it's not blocking SysDVR. \
+
+### Windows can't launch the client 
+SysDVR-Client is only available for 64bit Windows, if you're using a 32bit version you can't use it.
 
 ### Install MSVC Redistributables
 Some of the included components require installing [Microsoft VC++ libs](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads), depending on your Windows version you may need the x86 or x64 version (or both)
@@ -59,7 +39,7 @@ Some of the included components require installing [Microsoft VC++ libs](https:/
 Before starting to show anything the video player needs to aqcuire a keyframe, this usually happens automatically every ~2 seconds but for games where the screen is mostly static like 2D platformers this may take some time. A simple fix is to move the game camera around so the console emits a keyframe.
 
 ### The video is laggy or there are a lot of glitches
-Try enabling advanced options in the GUI and enabling `Ignore Audio/Video sync`, from the command line use `--debug nosync`
+Try to `Disable Audio/Video sync` in the settings, this will reduce latency but may cause audio to be out of sync.
 Make sure the connection between the console and your pc is good enough, if streaming via network move both closer to the router or switch to LAN, for USB try using an higher quality wire.
 
 ### When using `Simple network mode` there's a lot of delay or it increses over time

@@ -1,17 +1,13 @@
 To use this mode you must [setup SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup) and then the [USB driver](https://github.com/exelix11/SysDVR/wiki/USB-Driver).
 
-To stream via USB select `USB` mode in SysDVR Settings on your console.
+To stream via USB select `USB` mode in SysDVR Settings on your console, then **launch a compatible game**.
 
-Now **launch a compatible game** and connect with the client in one of the following ways.
+Then launch Sysdvr-Client on your device and select `USB mode`, the console should appear in the list, select it to start streaming. 
 
-### SysDVR-ClientGUI (Windows only)
-Select `USB (requires setting up USB drivers)` and click launch.
+On Windows if this is the first time you are using SysDVR you will need to install the driver or streaming will not work, you can do it from the `USB Driver` option in the main menu of the client.
 
-If this is the first time you are using SysDVR you may be prompted to install the driver, click yes and follow through the steps, it may take a few minutes just be patient. If everything went correctly **unplug the console**, wait a few seconds then try streaming again.
+You can also launch SysDVR-Client in a way that will automatically connect to your console, you can do this using one of the following methods:
+- `SysDVR-Client.exe usb` : Will make the client automatically connect to the first console it detects
+- `SysDVR-Client.exe usb --serial 123` : Will make the client connect to the first console it detects with with a serial number that ends with 123
 
-### SysDVR-Client
-Launch `SysDVR-Client usb` to begin streaming.
-
-You can specify `--no-audio` and `--no-video` at the end to disable one of the streams.
-
-If you don't like the built-in video player you can stream to a different one using one of the [external player options](https://github.com/exelix11/SysDVR/wiki/Advanced-tips#streaming-with-different-players).
+You can check out the other options by running `SysDVR-Client.exe --help`

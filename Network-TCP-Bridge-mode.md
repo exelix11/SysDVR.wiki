@@ -1,17 +1,12 @@
 To use this mode you must [setup SysDVR-Client](https://github.com/exelix11/SysDVR/wiki/SysDVR-Client-setup), the USB driver is not needed.
 
-To use this mode select `TCP Bridge` mode in SysDVR Settings on your console.
+To use this mode select `TCP Bridge` mode in SysDVR Settings on your console and **launch a compatible game**.
 
-Now **launch a compatible game** and connect with the client in one of the following ways.
+Then launch Sysdvr-Client on your device and select `Network mode`, the console should appear automatically in the list in a few seconds. If it doesn't appear you can type the console IP address manually, you can find it in the settings.
 
-### SysDVR-ClientGUI (Windows only)
-Select `TCP Bridge (network mode)`, type your switch IP address and click launch. In a few seconds the stream should start.
+You can also launch SysDVR-Client in a way that will automatically connect to your console, you can do this using one of the following methods:
+- `SysDVR-Client.exe bridge` : The bridge option will make the client automatically connect to the first console it detects
+- `SysDVR-Client.exe bridge 192.168.X.Y` : Will make the client try to connect to the console at the specified IP address
+- `SysDVR-Client.exe bridge --serial 123` : Will make the client try to connect to the first console it detects with with a serial number that ends with 123
 
-You can find your console IP address in the settings.
-
-### SysDVR-Client
-Launch it like: `SysDVR-Client bridge <switch ip address>`, replace `<switch ip address>` with your console IP address, no port is needed.
-
-You can specify `--no-audio` or `--no-video` at the end to disable one of the streams.
-
-If you don't like the built-in video player you can stream to a different one using one of the [external player options](https://github.com/exelix11/SysDVR/wiki/Advanced-tips#streaming-with-different-players).
+You can check out the other options by running `SysDVR-Client.exe --help`
