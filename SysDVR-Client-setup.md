@@ -7,7 +7,7 @@ Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases) and downlo
 
 - `SysDVR-Client-Windows-x64.7z` is the Windows release for x64 systems
 - `SysDVR-Client-Linux-x64.flatpak` is the Linux release for x64 systems, this is a [flatpak package](https://flatpak.org/) that can be used to easily install SysDVR-Client on Linux.
-- `SysDVR-Client-MacOs-arm64.zip` is the Mac OS release for both arm64 "apple silicon" systems
+- `SysDVR-Client-MacOs-arm64.zip` is the Mac OS release for arm64 "apple silicon" systems
 - `SysDVR-Client-MacOs-x64.zip` is the Mac OS release for intel x64 systems
 - `SysDVR-Client-Android-arm64.apk` is the android release
 - `SysDVR-Client-dotnet.zip` is the cross platform build of SysDVR-Client, you should not use this unless you know what you are doing
