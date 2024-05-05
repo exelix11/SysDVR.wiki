@@ -10,7 +10,7 @@ Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases) and downlo
 - `SysDVR-Client-MacOs-arm64.zip` is the Mac OS release for arm64 "apple silicon" systems
 - `SysDVR-Client-MacOs-x64.zip` is the Mac OS release for intel x64 systems
 - `SysDVR-Client-Android-arm64.apk` is the android release
-- `SysDVR-Client-dotnet.zip` is the cross platform build of SysDVR-Client, you should not use this unless you know what you are doing
+- `SysDVR-Client-dotnet.zip` is the cross platform build of SysDVR-Client for other unsupported architectures, to use it follow the `Manual Install` section.
 
 ## Windows setup
 
@@ -28,7 +28,11 @@ Note that as of 6.0 the android release only supports 64-bit arm devices (that i
 
 ## MacOS setup
 
-MacOS does not require any special setup, just extract the release and launch the `SysDVR-Client` file
+MacOS does not usually require any special setup, just extract the release and launch the `SysDVR-Client` file.
+
+However, on some machines you will need to add a signature exception since SysDVR is not signed, you can read how here : https://support.apple.com/en-us/102445#openanyway
+
+If the above still doesn't work you will have to self-sign the dylib files to make them run on your mac, to do this open a terminal in the `runntimes/osx-arch/native` folder you extracted from the zip and run `codesign --remove-signature -v *.dylib` and then `codesign -s - -v *.dylib`. The osx-arch part depends on your CPU, you should have only one folder with the name starting with `osx-` so you can't go wrong.
 
 ## Linux setup
 
