@@ -61,18 +61,20 @@ For this you will need to download the `SysDVR-Client-dotnet.7z` release.
 1) Download and install [.NET](https://dotnet.microsoft.com/download).
    - You need .NET 8 or newer, mono and .NET core will not work
    - Microsoft provides packages for the most common package managers and distros
-2) Install SDL2 `sudo apt install libsdl2-dev`
+2) Install SDL2 and SDL2-image `sudo apt install libsdl2-dev libsdl2-image-dev`
 3) Install libusb `sudo apt install libusb-1.0-0-dev`
-4) Install ffmpeg `sudo apt install ffmpeg`
+4) Install ffmpeg `sudo apt install libavcodec59`
    - You need ffmpeg 5.1.x
    - In particular we need libavcodec59, this may not be available in your package manager, if that's the case you'll have to build ffmpeg from source
    - Failing to install the exact version of ffmpeg will result in a module not found error when you launch SysDVR-Client
 4) Extract the `SysDVR-Client-dotnet.7z` archive
-5) Download and compile [CimguiSDL2Cross](https://github.com/exelix11/CimguiSDL2Cross/tree/master/cimgui) following the instructions, this is a custom fork of Cimgui that enables support for SDL2, copy the output .so file to the `runtimes/your_platform/native` folder, for example `runtimes/linux-arm64/native` for linux on arm64.
+5) Download and compile [CimguiSDL2Cross](https://github.com/exelix11/CimguiSDL2Cross/) following the steps from the [github actions workflow](https://github.com/exelix11/CimguiSDL2Cross/tree/master/.github/workflows) for your OS, this is a custom fork of Cimgui that enables support for SDL2, copy the output .so file to the `runtimes/your_platform/native` folder, for example `runtimes/linux-arm64/native` for linux on arm64.
 6) Open a terminal in the same folder where you extracted the zip and check if it works by running `dotnet SysDVR-Client.dll`
 7) Hope for the best
 
 You can run SysDVR client without CimguiSDL2Cross if specify the `--legacy` command line option, this will disable the new GUI and only show a simple video player.
+
+You can debug dynamic library loading issues by adding the `--debug dynlib` option to the command line.
 
 **Note that the guide uses `SysDVR-Client` to launch the client, since you are not on windows you will have to use `dotnet SysDVR-Client.dll` instead with the terminal opened in the same folder as the extracted zip**
 
