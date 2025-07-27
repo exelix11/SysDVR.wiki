@@ -15,7 +15,7 @@ To remove SysDVR delete the `/atmosphere/contents/00FF0000A53BB665` folder, to r
 ### The SysDVR-settings app says that SysDVR isn't running but i've set it up correctly
 If you're using the full version SysDVR launches ~20 seconds after console boot, if you launch the settings up too quickly it won't connect, wait a bit and try again. \
 SysDVR USB-Only version doesn't support the settings app. \
-In case you copied SysDVR with the console on you have to reboot for it to launch.
+If none of this works you might have an old version of Atmosphere or some setup issue on your SD card. Try to reinstall atmosphere and then SysDVR.
 
 ### The SysDVR-settings app says that SysDVR is outdated
 If you just updated SysDVR reboot your console, sysmodules are reloaded only on reboot.
