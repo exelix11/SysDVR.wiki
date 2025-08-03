@@ -33,7 +33,7 @@ If you're using a firewall make sure it's not blocking SysDVR. \
 SysDVR-Client is only available for 64bit Windows, if you're using a 32bit version you can't use it.
 
 ### Install MSVC Redistributables
-Some of the included components require installing [Microsoft VC++ libs](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads), depending on your Windows version you may need the x86 or x64 version (or both)
+Some of the included components require installing [Microsoft C++ redistribuable libraries](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-microsoft-visual-c-redistributable-version), depending on your Windows version you may need the x86 or x64 version (or both)
 
 ### Everything is setup correctly but no video is showing
 Before starting to show anything the video player needs to aqcuire a keyframe, this usually happens automatically every ~2 seconds but for games where the screen is mostly static like 2D platformers this may take some time. A simple fix is to move the game camera around so the console emits a keyframe.
