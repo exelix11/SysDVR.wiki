@@ -14,7 +14,7 @@ Go to the [Releases tab](https://github.com/exelix11/SysDVR/releases) and downlo
 
 ## Windows setup
 
-Before running SysDVR Client you may need to install latest **x64** MSVC libs from [Microsoft](https://support.microsoft.com/en-us/help/2977003/the-latest-supported-visual-c-downloads).
+Before running SysDVR Client you may need to install latest **x64** MSVC libs from [Microsoft](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170#latest-supported-redistributable-version).
 
 After that you should be ready to go, extract the release using 7zip or another archive program and launch `SysDVR-Client.exe`
 
